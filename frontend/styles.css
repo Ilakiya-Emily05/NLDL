@@ -1,0 +1,31 @@
+.main {
+    background-color: #f8fafc;
+}
+
+h1, h2, h3 {
+    color: #1e293b;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.metric-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
+
+.state-stable {
+    color: green;
+    font-weight: bold;
+}
+
+.state-mild {
+    color: orange;
+    font-weight: bold;
+}
+
+.state-severe {
+    color: red;
+    font-weight: bold;
+}
